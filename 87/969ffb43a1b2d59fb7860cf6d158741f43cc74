@@ -1,0 +1,21 @@
+.github/workflows/pages.yml
+  s_65242812118aee::t_3076a7438f43e6 11,14-15,17-23,26-27,31,33-43,47-48
+.github/workflows/update-feed.yml
+  s_65242812118aee::t_e1b2c117c4dcb3 8-10,14,16-22,25-27,43,45-55,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87969ffb43a1b2d59fb7860cf6d158741f43cc74",
+  "prompts": {},
+  "sessions": {
+    "s_65242812118aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279b1-3092-7a00-a809-40c3f0a0e276",
+        "model": "unknown"
+      },
+      "human_author": "rohdester <rohdester@gmail.com>"
+    }
+  }
+}
